@@ -1,0 +1,183 @@
+/* =========================
+   RESPONSIVIDADE
+   ========================= */
+
+/* Telas grandes (monitores widescreen acima de 1440px) */
+@media screen and (min-width: 1440px) {
+  .hero-section {
+    width: 70vh; /* aumenta a imagem */
+    right: 5%;
+  }
+
+  .hero-title {
+    font-size: 5rem;
+  }
+
+  .bio-card {
+    width: 280px; /* mais espaço pros cards */
+    font-size: 1.1rem;
+  }
+}
+
+/* Telas médias/grandes (notebooks padrão e monitores pequenos 4:3) */
+@media screen and (max-width: 1366px) {
+  .hero-section {
+    width: 70vh;
+    right: 5%;
+  }
+
+  .hero-bio {
+    gap: 2rem; /* reduz espaço entre os cards */
+  }
+
+  .bio-card-pessoal, .bio-card-professional  {
+    width: 290px;
+    padding: 1rem;
+  }
+
+  .hero-title {
+    top: 15%;
+    font-size: 2rem;
+  }
+}
+
+/* Tablets em modo paisagem e telas até 1024px */
+@media screen and (max-width: 1024px) {
+  .hero-section {
+    width: 40vw;
+    top: 45%;
+  }
+
+  .hero-title {
+    font-size: 1.7rem;
+    bottom: 8%;
+  }
+
+  .hero-bio {
+    gap: 1rem;
+    top: 55%;
+    left: 5%;
+    transform: translateY(-50%);
+  }
+
+  .bio-card-pessoal, .bio-card-professional  {
+    width: 450px;
+  }
+}
+
+/* Tablets em modo retrato e celulares grandes (até 768px) */
+@media screen and (max-width: 768px) {
+  .hero-bio {
+    align-items: center;
+    left: 50%;
+    top: auto;
+    bottom: 10%;
+    transform: translateX(-50%);
+    align-items: stretch;
+  }
+
+  .bio-card {
+    margin-bottom: 1rem;
+  }
+
+    .bio-card p {
+    font-size: 16px;
+  }
+
+  .hero-title {
+    font-size: 24px;
+    bottom: 45%;
+    max-width: 95vw;
+  }
+
+  .hero-section {
+    width: 80vw;
+    height: auto;
+    top: 1%;
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+  }
+
+  .hero-wrapper {
+    width: 60vw;
+    height: auto;
+    top: 5%;
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+  }
+
+  .hero-image {
+    width: 100%;
+    height: auto;
+  }
+
+  .taskbar {
+    bottom: 5%;
+    left: 50%;
+    padding: 0.5rem 1rem;
+  }
+
+  .taskbar-list {
+    gap: 1.5rem;
+  }
+
+  .taskbar-item a,
+  .taskbar-item {
+    font-size: 1.5rem;
+  }
+}
+
+
+/* Celulares pequenos (até 480px) */
+@media screen and (max-width: 480px) {
+  .hero-title {
+    right: auto;
+    font-size: 20px;
+    top: 48%;
+  }
+
+    .hero-wrapper {
+    width: 70vw;
+    height: auto;
+    top: 5%;
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+  }
+
+  .hero-bio{
+    width: 100%;
+    height: auto;
+    bottom: 20%;
+    padding: 5px;
+    gap: 5px;
+    align-items: stretch;
+  }
+
+  .bio-card p {
+    font-size: 12px;
+  }
+  
+  .social-links{
+    bottom: 15%;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+    .taskbar {
+    bottom: 2%;
+    left: 50%;
+    padding: 0.5rem 1rem;
+  }
+
+  .taskbar-list {
+    gap: 1.5rem;
+  }
+
+  .taskbar-item a,
+  .taskbar-item {
+    font-size: 1.5rem;
+  }
+}

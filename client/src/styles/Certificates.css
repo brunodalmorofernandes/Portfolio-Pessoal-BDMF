@@ -1,0 +1,172 @@
+.certificates-section {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+/* Título fixo no topo da tela */
+.certificates-title {
+  position: absolute;
+  top: 5%;
+  left: 50%;
+  transform: translateX(-50%);
+
+  padding: 1rem 2rem;
+
+  font-size: 24px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+
+  border-radius: 1rem;
+  color: var(--certs-title-clr);
+  background: var(--certs-title-bkg);
+  border: 1px solid var(--certs-title-brd);
+
+  backdrop-filter: blur(1px) saturate(180%);
+  -webkit-backdrop-filter: blur(1px) saturate(180%);
+  box-shadow: 0 8px 20px var(--certs-title-sdw);
+}
+
+/* Grid fixo e centralizado */
+.certificates-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  justify-items: center;
+  padding: 2rem;
+}
+
+.certificates-wrapper{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+/* Card fixo em 16:9 */
+.certificate-card {
+  width: 200px;        
+  aspect-ratio: 4 / 3;     
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  padding: 1rem;
+
+  backdrop-filter: blur(1px) saturate(180%);
+  -webkit-backdrop-filter: blur(12px) saturate(160%);
+  background: var(--certs-card-bkg);
+  box-shadow: 0 8px 20px var(--certs-card-sdw);
+  border: 1px solid var(--certs-card-brd);
+  border-radius: 16px;
+
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.certificate-card:hover {
+  transform: scale(1.05);
+}
+
+/* Imagem ocupa 100% da área do card */
+.certificate-image-wrapper {
+  border-radius: 12px;
+  overflow: hidden;
+  flex: 1;
+}
+
+.certificate-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Título abaixo da imagem */
+.certificate-title {
+  margin-top: 0.5rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--certs-title-clr);
+}
+
+/* Modal geral (fundo escuro) */
+.certificate-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+  animation: fadeIn 0.3s ease;
+}
+
+/* Conteúdo do modal */
+.certificate-modal-content {
+  background: var(--certs-card-bkg);
+  padding: 1rem;
+  border-radius: 12px;
+  max-width: 60vw;
+  max-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.5);
+  animation: scaleIn 0.3s ease;
+}
+
+.certificate-modal-image {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+.certificate-modal-title {
+  margin-top: 1rem;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: var(--certs-title-clr);
+}
+
+/* Animações */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes scaleIn {
+  from { transform: scale(0.9); opacity: 0; }
+  to   { transform: scale(1); opacity: 1; }
+}
+
+@media screen and (max-width: 768px) {
+  .certificates-grid{
+    grid-template-columns: repeat(2, 1fr);
+
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+
+    padding: 0.5rem;
+  }
+
+  .certificate-card{
+    width: 180px;
+  }
+
+  .certificate-title{
+    top: 2px;
+  }
+
+}

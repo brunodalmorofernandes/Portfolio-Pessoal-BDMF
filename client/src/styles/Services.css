@@ -1,0 +1,353 @@
+/* =========================
+   WRAPPER
+   ========================= */
+.services-wrapper {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* =========================
+   PÁGINA DE SERVIÇO
+   ========================= */
+.service-page {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transition: transform 0.7s ease-in-out, opacity 0.4s ease;
+  opacity: 0;
+}
+
+.service-page.active {
+  transform: translateY(0%);
+  opacity: 1;
+}
+
+.service-page.above {
+  transform: translateY(-100%);
+}
+
+.service-page.below {
+  transform: translateY(100%);
+}
+
+/* =========================
+   ÍCONES
+   ========================= */
+.service-icon {
+  position: absolute;
+  transition: all 0.3s ease-in-out;
+}
+
+.service-icon-uiux {
+  top: 50%;
+  left: 25%;
+  transform: translateY(-50%);
+  color: #f56e25;
+}
+
+.service-icon-uiux:hover {
+  scale: 1.3;
+  animation: rotateColor 3s infinite;
+}
+
+.service-icon-frontend {
+  top: 50%;
+  right: 25%;
+  transform: translateY(-50%);
+  color: #126bc4;
+}
+
+.service-icon-frontend:hover {
+  scale: 1.3;
+  animation: rgb 3s ease-in-out infinite;
+}
+
+.service-icon-modeler {
+  top: 50%;
+  left: 20%;
+  transform: translateY(-50%);
+  color: #27ae60;
+}
+
+.service-icon-modeler:hover {
+  scale: 1.3;
+  animation: rotate 3s ease-in-out infinite;
+}
+
+/* =========================
+   TEXTO (CARD)
+   ========================= */
+.service-info {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 400px;
+  height: 400px;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+
+  /* Glassmorphism */
+  backdrop-filter: blur(2px) saturate(180%);
+  -webkit-backdrop-filter: blur(2px) saturate(180%);
+  background: var(--service-card-bkg);
+  border: 1px solid var(--service-card-brd);
+
+  box-shadow: var(--service-card-sdw);
+  transition: all 0.4s ease;
+}
+
+/* Card do título */
+.service-title-card {
+  padding-bottom: 1rem;
+  font-size: 1.5rem;
+  margin: 0;
+  text-align: center;
+  white-space: nowrap; 
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  color: var(--service-tittle-card)
+}
+
+.service-description-card ul {
+  list-style: inside;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  line-height: 1.8;
+  margin: 2px;
+  padding: 0;
+}
+
+.service-info li {
+  margin: 1rem;
+  font-size: 1.1rem;
+  line-height: 1.4;
+}
+
+/* Posições */
+.service-info-uiux {
+  right: 15%;
+  text-align: left;
+  margin-bottom: 0.6rem;
+  color: var(--service-desc-card);
+}
+
+.service-info-frontend {
+  left: 15%;
+  text-align: left;
+  line-height: 1.2;
+
+  color: var(--service-desc-card)
+}
+
+.service-info-modeler {
+  top: 50%;
+  right: 10%;
+  text-align: left;
+  line-height: 0.6;
+
+  color: var(--service-desc-card)
+}
+
+.service-info-modeler li {
+  text-align: left;
+  line-height: 1.2;
+  font-size: 15px;
+  margin-bottom: 0.8rem;
+}
+/* Hover clean */
+.service-info:hover {
+  transform: translateY(-50%) scale(1.05);
+  background: rgba(255, 255, 255, 0.12);
+}
+
+
+/* =========================
+   KEYFRAMES
+   ========================= */
+
+   @keyframes rotateColor {
+  0% {
+    transform: translateY(-50%) rotate(0deg);
+    color: #f56e25; 
+    filter: drop-shadow(0 0 24px rgb(245, 110, 37, 0.8))
+  }
+  50% {
+    transform: translateY(-50%) rotate(180deg);
+    color: #007acc; 
+    filter: drop-shadow(0 0 24px rgb(0, 122, 204, 0.8))
+  }
+  100% {
+    transform: translateY(-50%) rotate(360deg);
+    color: #f56e25; 
+    filter: drop-shadow(0 0 24px rgb(245, 110, 37, 0.8))
+  }
+}
+
+   @keyframes rotate {
+  0% {
+    transform: translateY(-50%) rotate(0deg);
+    color: #27ae60; 
+  }
+  33% {
+    transform: translateY(-50%) rotate(120deg);
+    color: #126bc4; 
+  }
+  66% {
+    transform: translateY(-50%) rotate(220deg);
+    color: #f56e25; 
+  }
+  100% {
+    transform: translateY(-50%) rotate(360deg);
+    color: #27ae60; 
+  }
+}
+
+@keyframes rgb {
+  0% {
+    color: #126bc4; /* vermelho */
+    filter: drop-shadow(0 0 12px #126bc4);
+  }
+  33% {
+    color: #27ae60;
+    filter: drop-shadow(0 0 12px #27ae60);
+  }
+  66% {
+    color: #f56e25; /* azul */
+    filter: drop-shadow(0 0 12px #f56e25);
+  }
+  100% {
+    color: #126bc4; /* volta pro vermelho */
+    filter: drop-shadow(0 0 12px #126bc4);
+  }
+}
+
+/* =========================
+   RESPONSIVIDADE
+   ========================= */
+
+/* =========================
+   CELULARES PEQUENOS (até 480px)
+   ========================= */
+@media (max-width: 480px) {
+  .service-page {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding-top: 2rem;
+  }
+
+  .service-info:hover{
+    scale: 0.8;
+  }
+  .service-info-uiux {
+    position: relative;
+    top: 30%;
+    left: 0;
+    width: 80%;
+    height: auto;
+    text-align: center;
+  }
+  
+  .service-icon-uiux {
+    position: relative;
+    top: 10%;
+    left: 0;
+    scale: 0.6;
+    margin-bottom: 1rem;
+  }
+
+  .service-icon-uiux:hover {
+   scale: 0.8;
+  }
+
+  .service-title-card-frontend{
+    white-space: normal;  
+    word-wrap: break-word;  
+    overflow-wrap: break-word;
+  }
+
+  .service-info-frontend {
+    position: relative;
+    top: 30%;
+    left: 0;
+    width: 80%;
+    height: auto;
+    text-align: center;
+  }
+
+  .service-icon-frontend {
+    position: relative;
+    top: 10%;
+    left: 0;
+    scale: 0.6;
+    margin-bottom: 1rem;
+  }
+
+  .service-icon-frontend:hover {
+   scale: 0.8;
+  }
+
+  .service-info-modeler {
+    position: relative;
+    top: 30%;
+    left: 0;
+    width: 80%;
+    height: auto;
+    text-align: center;
+  }
+
+  .service-icon-modeler {
+    position: relative;
+    top: 10%;
+    left: 0;
+    scale: 0.6;
+    margin-bottom: 1rem;
+  }
+
+  .service-icon-modeler:hover {
+   scale: 0.8;
+  }
+}
+
+/* =========================
+   TABLET (481px - 1024px)
+   ========================= */
+@media (min-width: 481px) and (max-width: 1024px) {
+
+  .service-info-uiux {
+    top: 50%;
+    right: 10%;
+    transform: translateY(-50%);
+    text-align: center;
+  }
+  
+  .service-icon-uiux {
+    left: 15%;
+  }
+
+  .service-icon-uiux:hover {
+   scale: 1.1;
+  }
+
+  .service-info-frontend {
+    right: 10%;
+    text-align: center;
+  }
+
+  .service-icon-frontend {
+    right: 15%;
+  }
+
+  .service-icon-frontend:hover {
+   scale: 1.1;
+  }
+}

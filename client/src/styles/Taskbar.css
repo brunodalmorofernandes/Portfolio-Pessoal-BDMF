@@ -1,0 +1,52 @@
+/* =========================
+   Taskbar - estilo glass
+   ========================= */
+.taskbar {
+  position: fixed;
+  bottom: 5%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 100;
+
+  background: var(--tsk-color-card);
+  backdrop-filter: blur(1px) saturate(180%);
+  -webkit-backdrop-filter: blur(15px) saturate(180%);
+  border-radius: 2rem;
+  border: 1px solid var(--tsk-color-border);
+
+  padding: 0.6rem 1.2rem;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transition: all 1s ease;
+}
+
+.taskbar-list {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+.taskbar-item a,
+.taskbar-item {
+  color: var(--icon-color-tsk);
+  font-size: 1.4rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.taskbar-item:hover {
+  transform: translateY(-4px) scale(1.1);
+  color: var(--icon-color-tsk-h);
+}
+
+@media screen and (max-width: 480px) {
+
+  .taskbar{
+    bottom: 1%;
+  }
+
+}

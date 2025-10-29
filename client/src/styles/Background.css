@@ -1,0 +1,36 @@
+/* Fundo base */
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg-color); /* roxo escuro */
+  position: relative;
+}
+
+/* Canvas sempre no fundo */
+.background-canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+}
+
+/* Vinheta suave para reforçar foco no centro */
+body::after {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background: radial-gradient(
+    ellipse at center,
+    #04040400 0%,
+    var(--vignette-color) 80%
+  );
+
+  z-index: -1;
+  pointer-events: none;
+}

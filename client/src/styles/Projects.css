@@ -1,0 +1,203 @@
+/* ==========================================================
+   PROJECTS SECTION — Estrutura base
+   ========================================================== */
+
+.projects-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* ----------------------------------------------------------
+   Título fixo da seção
+   ---------------------------------------------------------- */
+.projects-title {
+  position: absolute;
+  top: 5%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+
+  font-size: 24px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+
+  padding: 1rem 2rem;
+  border-radius: 1rem;
+  color: var(--proj-title-clr);
+  background: var(--proj-title-bkg);
+  border: 1px solid var(--proj-title-brd);
+
+  backdrop-filter: blur(1px) saturate(180%);
+  -webkit-backdrop-filter: blur(1px) saturate(180%);
+  box-shadow: 0 8px 20px var(--proj-title-sdw);
+}
+
+/* ==========================================================
+   PROJECTS LIST / CAROUSEL
+   ========================================================== */
+
+.projects-list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap; 
+  gap: 2rem;
+  width: 100%;
+  height: 100%;
+  padding-top: 2rem;
+
+  overflow-y: hidden;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+
+  transition: all 0.3s ease;
+  z-index: 4;
+}
+
+/* ----------------------------------------------------------
+   Card base
+   ---------------------------------------------------------- */
+.project-card {
+  flex: 0 0 auto;
+  width: 220px;
+  height: 400px;
+  scroll-snap-align: center;
+  position: relative;
+  text-align: center;
+  cursor: pointer;
+
+  background: var(--proj-card-bkg);
+  border: var(--proj-card-brd);
+  border-radius: 16px;
+  backdrop-filter: blur(6px) saturate(160%);
+  box-shadow: 0 8px 20px var(--proj-card-sdw);
+
+  transition: all 0.4s ease-in-out;
+}
+
+/* ----------------------------------------------------------
+   Card imagem e texto curto
+   ---------------------------------------------------------- */
+.project-basic img {
+  width: 100%;
+  height: 55%;
+  padding: 10px;
+  object-fit: cover;
+  border-radius: 24px;
+}
+
+.project-title {
+  margin: 0.5rem 0;
+  font-size: 1.2rem;
+  color: var(--proj-card-title-clr);
+}
+
+.project-short {
+  font-size: 0.9rem;
+  color: var(--proj-card-desc-clr);
+  padding: 0 0.5rem;
+}
+
+/* ==========================================================
+   CARD EXPANDIDO 
+   ========================================================== */
+
+.project-card.active {
+  position: fixed;
+  top: 5%;
+  left: 50%;
+  width: 300px;
+  height: 520px;
+  transform: translateX(-50%);
+  z-index: 200;
+
+  background: rgba(20, 20, 30, 0.95);
+  box-shadow: 0 0 40px rgba(0, 0, 0, 1);
+  border-radius: 18px;
+}
+
+.project-expanded {
+  padding: 1rem;
+  text-align: left;
+  font-size: 0.9rem;
+  overflow-y: auto;
+}
+
+/* estados visuais */
+.project-expanded.open {
+  opacity: 1;
+  transition: opacity 0.4s ease-in;
+}
+
+.project-expanded.closed {
+  opacity: 0;
+  transition: opacity 0.3s ease-out;
+}
+
+/* texto longo */
+.project-long {
+  margin-top: 0.5rem;
+  line-height: 1.4;
+  color: var(--proj-card-desc-clr)
+}
+
+/* ==========================================================
+   TECNOLOGIAS (ícones)
+   ========================================================== */
+
+.project-techs {
+  display: flex;
+  justify-content: center;
+  justify-items: center;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  margin: 1rem;
+}
+
+.tech-icon {
+  font-size: 2rem;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.tech-icon:hover {
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 12px currentColor);
+}
+
+/* ==========================================================
+   RESPONSIVIDADE
+   ========================================================== */
+
+@media (max-width: 768px) {
+  .projects-title {
+    margin-top: 2rem;
+    font-size: 2rem;
+    padding: 0.8rem 1.4rem;
+  }
+
+  .project-card {
+    width: 250px;
+    height: 450px;
+  }
+
+  .project-card.active {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 300px;
+    height: 550px;
+  }
+
+  .projects-list{
+    justify-content: left;
+    align-items: left;
+    padding: 0 2rem 0 2rem;
+  }
+}

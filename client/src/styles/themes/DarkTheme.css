@@ -1,0 +1,180 @@
+/* ====BACKGROUND==== */
+
+body.dark-theme {
+  --bg-color: #040312; /* Fundo roxo escuro */
+  --point-color: #522688ff; /* Pontos roxos */
+  --vignette-color: #040312; /* Vinheta escura */
+  transition: all 0.3s ease-in;
+}
+
+/* DarkTheme.css */
+body.dark-theme {
+  --theme-color: #522688ff; /* Cor da barra em tema escuro */
+}
+
+/* ====TASKBAR==== */
+
+body.dark-theme .taskbar{
+  --tsk-color-card: #ffffff0d;
+  --tsk-color-border: #ffffff1a;
+}
+body.dark-theme .taskbar-item {
+  --icon-color-tsk: #c7a5ff;
+}
+body.dark-theme .taskbar-item:hover {
+  --icon-color-tsk-h: #7115f9;
+}
+
+/* ====HERO==== */
+
+body.dark-theme .hero-title{
+  --hero-tittle: #c7a5ff;
+}
+body.dark-theme .bio-buttons button {
+  --bio-btn-border: #c7a5ff;
+  --bio-btn-bkg: hsla(0, 0%, 0%, 0.1);
+  --bio-btn-color: #fff;
+  --bio-btn-clr-h: #7115f9;
+  --bio-btn-clr-a: rgb(0, 0, 0);
+}
+body.dark-theme .bio-card-pessoal {
+  --bio-card-sdw: #9000ff1f;
+  --bio-card-brd: #ffffff33;
+  --bio-card-bkg: #5a5a5a1a;
+}
+body.dark-theme .bio-card-pessoal h2{
+  --card-h2-color: #c7a5ff;
+}
+body.dark-theme .bio-card-pessoal p{
+  --card-p-color: #ebe3ffe2;
+}
+body.dark-theme .bio-card-professional {
+  --bio-card-sdw: #9000ff1f;
+  --bio-card-brd: #ffffff33;
+  --bio-card-bkg: #5a5a5a07;
+}
+body.dark-theme .bio-card-professional h2{
+  --card-h2-color: #c7a5ff;
+}
+body.dark-theme .bio-card-professional p{
+  --card-p-color: #ebe3ffe2;
+}
+body.dark-theme .hero-wrapper {
+  --image-blur-r: -24px 0 24px hsla(222, 100%, 50%, 0.2);
+  --image-blur-l: 24px 0 24px hsla(0, 100%, 50%, 0.2);
+}
+
+body.dark-theme .hero-wrapper:hover .hero-image {
+  --image-blur-r-h: -3px 0 1px hsla(221, 100%, 50%, 0.1);
+  --image-blur-l-h: 3px 0 1px hsla(0, 100%, 50%, 0.1);
+}
+
+body.dark-theme .social-links-h a{
+  --social-link: #c7a5ff;
+  --social-links-bg: rgba(255, 255, 255, 0.1);
+
+  --linkedin-color: #126bc4;
+  --github-color: #522688ff;
+  --email-color: #c50911;
+  --whatsapp-color: #4eca5c;
+}
+
+/* ====CERTIFICATES==== */
+
+body.dark-theme .certificate-card{
+  --certs-card-bkg: #5a5a5a1a;
+  --certs-card-brd: #ffffff33;
+  --certs-card-sdw: #9000ff1f;
+}
+body.dark-theme .certificates-title{
+  --certs-title-bkg: #5a5a5a1a;
+  --certs-title-brd: #ffffff33;
+  --certs-title-sdw: #9000ff1f;
+
+  --certs-title-clr: #c7a5ff;
+}
+
+body.dark-theme .certificate-title{
+  --certs-title-clr: #c7a5ff;
+}
+/* ====FOOTER==== */
+
+body.dark-theme .quote-text{
+  --footer-text-primary: #c7a5ff;
+}
+body.dark-theme .quote-author{
+  --footer-text-secondary: #ebe3ffe2;
+}
+body.dark-theme .footer-bar {
+  --footer-text-secondary: #c7a5ff;
+}
+
+body.dark-theme .footer-button{
+  --footer-btn-text-h: white;
+  --footer-btn-text: #ebe3ffe2;
+  --footer-btn-brd: #c7a5ff;
+  --footer-btn-clr: #7015f905;
+  --footer-btn-clr-h: #7115f9;
+  --footer-btn-brd-h: #7115f9;
+}
+
+body.dark-theme .social-links-f a{
+  --social-link-f: #c7a5ff;
+  --social-links-bg-f: rgba(255, 255, 255, 0.1);
+
+  --linkedin-color-f: #126bc4;
+  --github-color-f: #522688ff;
+  --email-color-f: #c50911;
+  --whatsapp-color-f: #4eca5c;
+}
+
+/* ====PROJECTS==== */
+
+body.dark-theme .projects-title {
+  --proj-title-sdw: #9000ff1f;
+  --proj-title-brd: #ffffff33;
+  --proj-title-bkg: #5a5a5a1a;
+
+  --proj-title-clr: #c7a5ff;
+}
+body.dark-theme .project-card {
+  --proj-card-brd: 1px solid #ffffff33;
+  --proj-card-sdw: #9000ff1f;
+  --proj-card-bkg: #5a5a5a1a;
+}
+body.dark-theme .project-card h3 {
+  --proj-card-title-clr: #c7a5ff;
+}
+body.dark-theme .project-card p {
+  --proj-card-desc-clr: #ebe3ffe2;
+}
+
+/* ====TECHNOLOGIES==== */
+
+body.dark-theme .tech-card {
+  --tech-ico-color: #c7a5ff;
+}
+
+body.dark-theme .active-tech {
+  --tech-card-bkg: #ffffff09;
+  --tech-card-brd: #ffffff33;
+  --tech-card-sdw: #9000ff1f;
+}
+
+body.dark-theme .active-tech-title {
+  --tech-title-clr: #c7a5ff;
+}
+
+body.dark-theme .active-tech-description{
+  --tech-desc-clr: #ebe3ffe2;
+}
+/* ====SERVICES==== */
+
+body.dark-theme .service-info{
+  --service-card-bkg: rgba(0, 0, 0, 0.05);
+  --service-card-brd: #c7a5ff3d;
+  --service-card-sdw: 10px -10px 32px rgba(144, 0, 255, 0.1);
+
+  --service-tittle-card: #c7a5ff;
+  --service-desc-card: #ebe3ffe2;
+}

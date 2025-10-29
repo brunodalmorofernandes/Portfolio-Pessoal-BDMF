@@ -1,0 +1,138 @@
+/* ====BACKGROUND==== */
+
+body.light-theme {
+  --bg-color: #ffffff; /* Fundo claro */
+  --point-color: #e32735; /* Pontos mais suaves */
+  --vignette-color: #f3f3f3; /* Vinheta clara */
+    transition: all 0.3s ease-out;
+}
+
+/* LightTheme.css */
+body.light-theme {
+  --theme-color: #e32735; /* Cor da barra em tema claro */
+}
+
+/* ====TASKBAR==== */
+
+body.light-theme .taskbar{
+  --tsk-color-card: rgba(128, 128, 128, 0.2);
+  --tsk-color-border: rgba(255, 0, 0, 0.5);
+}
+body.light-theme .taskbar-item {
+  --icon-color-tsk: #b60511;
+}
+body.light-theme .taskbar-item:hover {
+  --icon-color-tsk-h: #ff4141;
+}
+
+/* ====HERO==== */
+
+body.light-theme .hero-title{
+  --hero-tittle: #e32735;
+}
+body.light-theme .bio-card-pessoal, .bio-card-professional{
+  --bio-card-sdw: #00000033;
+  --bio-card-brd: #ff000080;
+  --bio-card-bkg: #ffffff1a;
+}
+body.light-theme .bio-card-pessoal h2, .bio-card-professional h2{
+  --card-h2-color: #e32735;
+}
+body.light-theme .bio-card-pessoal p, .bio-card-professional p{
+  --card-p-color: #6a4447db;
+}
+body.light-theme .hero-wrapper {
+  --image-blur-r: -16px 0 16px rgba(227, 39, 52, 0.5);
+  --image-blur-l: 16px 0 16px rgba(227, 39, 52, 0.5);
+}
+body.light-theme .hero-wrapper:hover .hero-image {
+  --image-blur-r-h: -3px 0 5px hsla(270, 100%, 50%, 0.5);
+  --image-blur-l-h: 3px 0 5px hsla(270, 100%, 50%, 0.5);
+}
+body.light-theme .social-links a{
+  --social-link: #e32735;
+  --social-links-bg: rgba(0, 0, 0, 0.1);
+
+  --linkedin-color: #126bc4;
+  --github-color: #522688ff;
+  --email-color: #c50911;
+  --whatsapp-color: #4eca5c;
+}
+body.light-theme .bio-buttons button {
+  --bio-btn-border: #ff000080;
+  --bio-btn-bkg: #ffffff1a;
+  --bio-btn-color: #c50911;
+  --bio-btn-clr-h: #ff4141;
+  --bio-btn-clr-a: rgb(0, 0, 0);
+}
+
+body.light-theme .social-links-h a{
+  --social-link: #e32735;
+  --social-links-bg: rgba(0, 0, 0, 0.1);
+
+  --linkedin-color: #126bc4;
+  --github-color: #522688ff;
+  --email-color: #c50911;
+  --whatsapp-color: #4eca5c;
+}
+
+/* ====CERTIFICATES==== */
+
+/* ====FOOTER==== */
+
+body.light-theme .quote-text{
+  --footer-text-primary: #e32735;
+}
+body.light-theme .quote-author{
+  --footer-text-secondary: #4d2325;
+}
+body.light-theme .footer-bar {
+  --footer-text-secondary: #e32735;
+}
+
+body.light-theme .footer-button{
+  --footer-btn-brd: #e32735;
+  --footer-btn-clr: #e3273407;
+  --footer-btn-clr-h: #e32735;
+  --footer-btn-brd-h: #e32735;
+}
+
+body.light-theme .social-links-f a{
+  --social-link-f: #e32735;
+  --social-links-bg-f: rgba(0, 0, 0, 0.1);
+
+  --linkedin-color-f: #126bc4;
+  --github-color-f: #522688ff;
+  --email-color-f: #c50911;
+  --whatsapp-color-f: #4eca5c;
+}
+
+/* ====PROJECTS==== */
+
+/* ====TECHNOLOGIES==== */
+
+body.light-theme .tech-card {
+  --tech-ico-color: #e32735;
+}
+
+body.light-theme .active-tech {
+  --tech-card-bkg: #ffffff1a;
+  --tech-card-brd: #ff000080;
+  --tech-card-sdw: #00000079;
+}
+
+body.light-theme .active-tech-title, .active-tech-description {
+  --tech-title-clr: #e32735;
+  --tech-desc-clr: #6a4447db;
+}
+/* ====SERVICES==== */
+
+body.light-theme .service-info{
+  --service-card-bkg: rgba(255, 255, 255, 0.01);
+  --service-card-brd: #e3273437;;
+  --service-card-sdw: 10px -10px 32px rgba(255, 0, 0, 0.1);
+
+  ---service-tittle-frontend: #e32735;
+  ---service-tittle-uiux: #e32735;
+  ---service-desc-card: #6a4447db;
+}

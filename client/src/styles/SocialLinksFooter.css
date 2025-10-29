@@ -1,0 +1,54 @@
+.social-links-f {
+  display: flex;
+  gap: 1.2rem;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  bottom: 25%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.social-links-f a {
+  font-size: 1.8rem;
+  padding: 0.6rem;
+  color: var(--social-link-f);
+  border-radius: 50%;
+  backdrop-filter: blur(0.1px);
+  background: var(--social-links-bg-f);
+  transition: all 0.3s ease;
+}
+
+.social-links-f a:hover {
+  transform: scale(1.2);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.linkedin-icon-f:hover{
+  color: var(--linkedin-color-f);
+  box-shadow: 0 0 15px var(--linkedin-color-f);
+}
+
+.github-icon-f:hover{
+  color: var(--github-color-f);
+  box-shadow: 0 0 15px var(--github-color-f);
+}
+
+.email-icon-f:hover{
+  color: var(--email-color-f);
+  box-shadow: 0 0 15px var(--email-color-f)
+}
+
+.whatsApp-icon-f:hover{
+  color: var(--whatsapp-color-f);
+  box-shadow: 0 0 15px var(--whatsapp-color-f)
+}
+
+@media screen and (max-width: 480px) {
+  .social-links-f{
+    transform: translateX(-50%);
+    bottom: 25%;
+    left: 50%;
+    scale: 0.9;
+  }
+}
